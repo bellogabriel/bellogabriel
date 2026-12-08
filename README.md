@@ -2,7 +2,7 @@
 
 🎯 Data Scientist | 🛠️ Engineer in Transition | 🌍 Lifelong Learner
 
-I'm an engineering professional transitioning into data science. I enjoy working with data to uncover insights and build tools that solve real-world problems. I'm currently focused on Python, pandas, exploratory data analysis, and telling stories through data. I recently completed a diploma program in data science at Altschool Africa, where I graduated as the Best Graduating Learner in the Data Science track. The experience was truly challenging and very enlightening. I am eagerly looking forward to working on that next exciting project.
+I'm an engineering professional transitioning into data science. I enjoy working with data to uncover insights and build tools that solve real-world problems. I'm currently focused on Python, pandas, exploratory data analysis, and telling stories through data. Earlier this year I completed a diploma program in data science at Altschool Africa, where I graduated as the Best Graduating Learner in the Data Science track. The experience was truly challenging and very enlightening. I am eagerly looking forward to working on that next exciting project. 
 
 ---
 
@@ -31,6 +31,7 @@ I'm an engineering professional transitioning into data science. I enjoy working
 - Advance machine learning models
 - SQL
 - Microsoft PowerBI
+- AI applications in Data Science
 
 ---
 
