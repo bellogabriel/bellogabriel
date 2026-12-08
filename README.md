@@ -9,6 +9,7 @@ I'm an engineering professional transitioning into data science. I enjoy working
 ## 🧰 Skills & Tools
 - Python • Pandas • NumPy • Matplotlib 
 - Jupyter Notebook • GitHub
+- MySQL
 - Data Cleaning • EDA • Visualization
 - Data Modelling • Model Validation
   
